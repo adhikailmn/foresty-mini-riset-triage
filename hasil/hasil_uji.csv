@@ -1,0 +1,5 @@
+kondisi,file_diuji,status,hash_sama,ukuran_awal,ukuran_kini,exif_tersisa,persen_exif,exif_hilang
+K1 - Read-Only Triage,K1_readonly.jpg,INTACT,True,19465,19465,6/6,100.0,Tidak ada
+K2 - Standard Copy (cp),K2_copy_biasa.jpg,INTACT,True,19465,19465,6/6,100.0,Tidak ada
+K3 - Chat Re-encode & Resize,K3_kompres_chat.jpg,TAMPERED,False,19465,9431,4/6,66.7,"GPSLatitude, Comment"
+K4 - EXIF Metadata Stripping,K4_hapus_exif.jpg,TAMPERED,False,19465,19046,0/6,0.0,"Make, Model, Artist, DateTimeOriginal, GPSLatitude, Comment"

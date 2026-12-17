@@ -1,0 +1,18 @@
+{
+  "waktu_utc": "2026-12-17T09:07:10.829316+00:00",
+  "nama_file": "K1_readonly.jpg",
+  "ukuran_byte": 19465,
+  "sha256_sebelum": "3af4d6bd18ff034c8ec49f2f8e4fd623fb048ed26c4b03712113f165aef5003e",
+  "sha256_sesudah": "3af4d6bd18ff034c8ec49f2f8e4fd623fb048ed26c4b03712113f165aef5003e",
+  "aman_saat_baca": true,
+  "exif": {
+    "Make": "DummyCamera",
+    "Model": "LabCam-01",
+    "Artist": "AdhikaDummy",
+    "DateTimeOriginal": "2026:12:01 09:30:00",
+    "GPSLatitude": -6.9733,
+    "Comment": "BUKTI-DUMMY-001 | Uji Lab FORESTY"
+  },
+  "jumlah_exif": 6,
+  "durasi_ms": 67.03
+}
